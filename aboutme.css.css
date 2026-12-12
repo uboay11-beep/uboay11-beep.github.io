@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: white;
+}
+
+
+.about {
+    width: 100%;
+    min-height: 100vh;
+    padding: 60px 8%;
+    background-color: #ffffff;
+}
+
+
+.about > h2 {
+    font-size: 42px;
+    color: black;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.about h2 span {
+    color: #151718;
+}
+
+
+.about > h2::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 5px;
+    background-color: #151718;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+
+.about > p {
+    max-width: 1000px;
+    font-size: 18px;
+    line-height: 1.9;
+    color: black;
+    margin-top: 30px;
+    margin-bottom: 55px;
+}
+
+
+.my-pictures {
+    margin-top: 40px;
+}
+
+
+.my-pictures h2 {
+    font-size: 32px;
+    color: black;
+    margin-bottom: 30px;
+}
+
+.my-pictures h2 span {
+    color: #151616;
+}
+
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+
+.photo {
+    width: 320px;
+    background-color: white;
+    border: 1px solid #303030;
+    border-left: 5px solid black;
+    border-radius: 12px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+
+.photo:hover {
+    transform: translateY(-5px);
+    border-color: black;
+    box-shadow: 0 8px 20px rgba(22, 139, 210, 0.15);
+}
+
+
+.photo img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.family-pic {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: 85% center;
+    border-radius: 10px;
+}
+
+
+.photo h3 {
+    font-size: 22px;
+    color: black;
+    margin-bottom: 12px;
+}
+
+
+.photo p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: black;
+}
+
+
+.home-btn {
+    display: inline-block;
+    margin-top: 45px;
+    padding: 13px 30px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.home-btn:hover {
+    background-color: black;
+    transform: translateY(-3px);
+}
+
+
+@media (max-width: 768px) {
+
+    .about {
+        padding: 40px 6%;
+    }
+
+    .about > h2 {
+        font-size: 32px;
+    }
+
+    .about > p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .my-pictures h2 {
+        font-size: 27px;
+    }
+
+    .gallery {
+        justify-content: center;
+    }
+
+    .photo {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .photo img {
+        width: 140px;
+        height: 140px;
+    }
+}
